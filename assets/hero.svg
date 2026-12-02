@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">RainShinay — developer profile</title>
+  <desc id="desc">Dark editorial banner with a lime accent, a mesh mark, and terminal details.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060806"/>
+      <stop offset="0.55" stop-color="#0a0d0a"/>
+      <stop offset="1" stop-color="#070907"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#b8f36b" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#b8f36b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#a8a1ff" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#a8a1ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".035"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b8f36b" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#b8f36b" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#b8f36b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="24" fill="url(#grid)"/>
+  <ellipse cx="1120" cy="60" rx="420" ry="300" fill="url(#glow)"/>
+  <ellipse cx="760" cy="360" rx="360" ry="180" fill="url(#violet)"/>
+
+  <g opacity=".34" stroke="#b8f36b" stroke-width="1" fill="none">
+    <path d="M840 40 1010 112 918 268 738 216 690 84Z"/>
+    <path d="M840 40 738 216M1010 112 918 268M690 84 918 268M840 40 690 84M1010 112 918 268"/>
+    <path d="M690 84 918 268M840 40 918 268" stroke-opacity=".45"/>
+  </g>
+  <g fill="#b8f36b">
+    <circle cx="840" cy="40" r="3.4"/>
+    <circle cx="1010" cy="112" r="3.4"/>
+    <circle cx="918" cy="268" r="3.4"/>
+    <circle cx="738" cy="216" r="3.4"/>
+    <circle cx="690" cy="84" r="3.4"/>
+  </g>
+
+  <g transform="translate(64 54)">
+    <path d="M17 0 0 30h34Z" fill="none" stroke="#b8f36b" stroke-width="2.3" stroke-linejoin="round"/>
+    <circle cx="17" cy="0" r="2.7" fill="#b8f36b"/>
+    <circle cx="0" cy="30" r="2.7" fill="#b8f36b"/>
+    <circle cx="34" cy="30" r="2.7" fill="#b8f36b"/>
+  </g>
+  <text x="112" y="76" fill="#b8f36b" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" font-weight="600" letter-spacing="3.4">RAINSHINAY / DEVELOPER</text>
+  <text x="112" y="99" fill="#6f7972" font-family="'JetBrains Mono',Consolas,monospace" font-size="9.5" letter-spacing="1.7">PROFILE · 2026</text>
+
+  <text x="64" y="178" fill="#eef3ea" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="-2.6">BUILD. SHIP.</text>
+  <text x="64" y="238" fill="#b8f36b" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="-2.6">MAKE IT WORK.</text>
+  <text x="66" y="274" fill="#99a29a" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="14">Сетевые инструменты, десктопные приложения и Android.</text>
+  <text x="66" y="296" fill="#6f7972" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="13">Без фальшивых статусов. С вниманием к деталям.</text>
+
+  <g transform="translate(64 318)">
+    <g font-family="'JetBrains Mono',Consolas,monospace" font-size="8.5" letter-spacing="1.2">
+      <rect x="0" y="0" width="94" height="24" rx="12" fill="#b8f36b" fill-opacity=".07" stroke="#b8f36b" stroke-opacity=".28"/>
+      <text x="47" y="15.7" text-anchor="middle" fill="#b8f36b">WINDOWS</text>
+      <rect x="104" y="0" width="94" height="24" rx="12" fill="#ffffff" fill-opacity=".02" stroke="#ffffff" stroke-opacity=".10"/>
+      <text x="151" y="15.7" text-anchor="middle" fill="#99a29a">ANDROID</text>
+      <rect x="208" y="0" width="158" height="24" rx="12" fill="#ffffff" fill-opacity=".02" stroke="#ffffff" stroke-opacity=".10"/>
+      <text x="287" y="15.7" text-anchor="middle" fill="#99a29a">NETWORK TOOLS</text>
+      <rect x="376" y="0" width="146" height="24" rx="12" fill="#ffffff" fill-opacity=".02" stroke="#ffffff" stroke-opacity=".10"/>
+      <text x="449" y="15.7" text-anchor="middle" fill="#99a29a">TYPESCRIPT</text>
+    </g>
+  </g>
+
+  <g transform="translate(736 86)">
+    <rect width="480" height="214" rx="14" fill="#090c09" stroke="#263025"/>
+    <rect x="1" y="1" width="478" height="34" rx="13" fill="#0e120e" stroke="#263025"/>
+    <circle cx="20" cy="18" r="4" fill="#b8f36b"/>
+    <circle cx="34" cy="18" r="4" fill="#f0b565" fill-opacity=".7"/>
+    <circle cx="48" cy="18" r="4" fill="#6f7972"/>
+    <text x="456" y="22" text-anchor="end" fill="#4f5a51" font-family="'JetBrains Mono',Consolas,monospace" font-size="8.5" letter-spacing="1.2">zsh — 80×24</text>
+    <g font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5">
+      <text x="24" y="68" fill="#b8f36b">$</text><text x="42" y="68" fill="#c9d1c7">whoami</text>
+      <text x="42" y="88" fill="#eef3ea">RainShinay</text>
+      <text x="24" y="118" fill="#b8f36b">$</text><text x="42" y="118" fill="#c9d1c7">currently</text>
+      <text x="42" y="138" fill="#a8a1ff">Underworld / network control</text>
+      <text x="24" y="168" fill="#b8f36b">$</text><text x="42" y="168" fill="#c9d1c7">stack</text>
+      <text x="42" y="188" fill="#99a29a">TypeScript · Kotlin · Node.js</text>
+    </g>
+    <rect x="24" y="202" width="9" height="2" rx="1" fill="#b8f36b">
+      <animate attributeName="opacity" values="1;.15;1" dur="1.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="0" y="342" width="1280" height="1" fill="url(#line)"/>
+  <text x="1216" y="76" text-anchor="end" fill="#3f4a41" font-family="'JetBrains Mono',Consolas,monospace" font-size="8.5" letter-spacing="1.4">OPEN TO BUILD</text>
+</svg>

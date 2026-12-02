@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="t d">
+  <title id="t">Underworld — flagship project</title>
+  <desc id="d">Dark project card for Underworld, a Windows and Android network toolkit.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080b08"/><stop offset="1" stop-color="#0d120c"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#b8f36b" stop-opacity=".22"/><stop offset="1" stop-color="#b8f36b" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b8f36b"/><stop offset=".7" stop-color="#b8f36b" stop-opacity=".15"/><stop offset="1" stop-color="#b8f36b" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1280" height="300" rx="22" fill="url(#bg)" stroke="#263025"/>
+  <rect width="1280" height="300" rx="22" fill="url(#grid)"/>
+  <ellipse cx="1120" cy="90" rx="360" ry="250" fill="url(#glow)"/>
+  <rect x="0" y="0" width="1280" height="2" rx="1" fill="url(#edge)"/>
+
+  <text x="60" y="56" fill="#b8f36b" font-family="'JetBrains Mono',Consolas,monospace" font-size="9.5" letter-spacing="2.4">01 / FLAGSHIP</text>
+  <text x="58" y="124" fill="#eef3ea" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="58" font-weight="800" letter-spacing="-2.8">UNDERWORLD</text>
+  <text x="60" y="156" fill="#99a29a" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="14">Windows network toolkit + Android companion.</text>
+  <text x="60" y="178" fill="#6f7972" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="12.5">WARP · Zapret · Telegram WS · hosts · diagnostics — with honest state.</text>
+
+  <g transform="translate(60 208)" font-family="'JetBrains Mono',Consolas,monospace" font-size="8.5" letter-spacing="1">
+    <rect width="76" height="23" rx="11.5" fill="#b8f36b" fill-opacity=".08" stroke="#b8f36b" stroke-opacity=".3"/><text x="38" y="15.3" text-anchor="middle" fill="#b8f36b">PRODUCT</text>
+    <rect x="84" width="108" height="23" rx="11.5" fill="#fff" fill-opacity=".02" stroke="#fff" stroke-opacity=".09"/><text x="138" y="15.3" text-anchor="middle" fill="#99a29a">WINDOWS x64</text>
+    <rect x="200" width="92" height="23" rx="11.5" fill="#fff" fill-opacity=".02" stroke="#fff" stroke-opacity=".09"/><text x="246" y="15.3" text-anchor="middle" fill="#99a29a">ANDROID</text>
+  </g>
+  <text x="60" y="262" fill="#4f5a51" font-family="'JetBrains Mono',Consolas,monospace" font-size="8.5" letter-spacing="1.5">PRIVATE BUILD · IN DEVELOPMENT</text>
+
+  <g transform="translate(970 54)" opacity=".9">
+    <path d="M87 0 0 150h174Z" fill="none" stroke="#b8f36b" stroke-width="2" stroke-linejoin="round" stroke-opacity=".65"/>
+    <path d="M87 46 27 150h120Z" fill="none" stroke="#b8f36b" stroke-width="1" stroke-opacity=".3"/>
+    <circle cx="87" cy="0" r="4" fill="#b8f36b"/>
+    <circle cx="0" cy="150" r="4" fill="#b8f36b"/>
+    <circle cx="174" cy="150" r="4" fill="#b8f36b"/>
+    <circle cx="87" cy="46" r="2.2" fill="#a8a1ff"/>
+    <circle cx="27" cy="150" r="2.2" fill="#a8a1ff"/>
+    <circle cx="147" cy="150" r="2.2" fill="#a8a1ff"/>
+  </g>
+  <g transform="translate(892 216)" font-family="'JetBrains Mono',Consolas,monospace" font-size="8.5" letter-spacing="1.2">
+    <text fill="#6f7972">CONTROL PLANE</text>
+    <text y="15" fill="#b8f36b">● IN DEVELOPMENT</text>
+  </g>
+</svg>
