@@ -41,7 +41,7 @@
   </tr>
 </table>
 
-> **NOW** — Underworld 1.0: Windows x64 + Android.  
+> **NOW** — Underworld 0.1: Windows x64 + Android.  
 > WARP, WireGuard, DNS, hosts и диагностика. Исходники продукта закрыты.
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -60,7 +60,7 @@
 
 ## 03 · SELECTED WORK
 
-<img src="./assets/underworld.svg" alt="Underworld — Windows network toolkit and Android companion" width="100%" />
+<img src="./assets/underworld-card.svg" alt="Underworld — Windows network toolkit and Android companion" width="100%" />
 
 **Underworld** — мой основной проект: спокойный контроль над соединением без имитации результата.
 

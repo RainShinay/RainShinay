@@ -15,7 +15,7 @@
   <text x="60" y="56" fill="#b8f36b" font-family="'JetBrains Mono',Consolas,monospace" font-size="9.5" letter-spacing="2.4">01 / FLAGSHIP</text>
   <text x="58" y="124" fill="#eef3ea" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="58" font-weight="800" letter-spacing="-2.8">UNDERWORLD</text>
   <text x="60" y="156" fill="#99a29a" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="14">Windows network toolkit + Android companion.</text>
-  <text x="60" y="178" fill="#6f7972" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="12.5">WARP · Zapret · Telegram WS · hosts · diagnostics — with honest state.</text>
+  <text x="60" y="178" fill="#6f7972" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="12.5">WARP / WIREGUARD / DNS / HOSTS / DIAGNOSTICS — with honest state.</text>
 
   <g transform="translate(60 208)" font-family="'JetBrains Mono',Consolas,monospace" font-size="8.5" letter-spacing="1">
     <rect width="76" height="23" rx="11.5" fill="#b8f36b" fill-opacity=".08" stroke="#b8f36b" stroke-opacity=".3"/><text x="38" y="15.3" text-anchor="middle" fill="#b8f36b">PRODUCT</text>
