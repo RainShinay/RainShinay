@@ -68,19 +68,6 @@
 - **Android** — настоящий WARP через WireGuard, проверка выхода через Cloudflare и опциональный Shizuku для Private DNS.
 - **Принцип** — сначала проверить, потом показать статус.
 
-### Публичные репозитории
-
-| Repository | Stack | About |
-|:--|:--|:--|
-| [<code>discord-bot</code>](https://github.com/RainShinay/discord-bot) | <code>TypeScript</code> · <code>Node.js</code> | Бот и эксперименты с автоматизацией. |
-| [<code>Utmm-Hub-V1</code>](https://github.com/RainShinay/Utmm-Hub-V1) | <code>C</code> | Ранний небольшой скрипт. |
-| [<code>FOG-Prime55</code>](https://github.com/RainShinay/FOG-Prime55) | <code>Windows</code> · <code>C</code> | Форк FOG Prime: настройка Discord и YouTube. |
-| [<code>Slipgate</code>](https://github.com/RainShinay/Slipgate) | <code>TypeScript</code> | Форк Slipgate. |
-
-<p align="center">
-  <a href="https://github.com/RainShinay?tab=repositories"><strong>Все репозитории →</strong></a>
-</p>
-
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 04 · PUBLIC SIGNAL
