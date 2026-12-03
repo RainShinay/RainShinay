@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=B8F36B&background=0D100F&center=true&vCenter=true&width=700&height=36&lines=TypeScript+%C2%B7+Kotlin+%C2%B7+Node.js;Windows+%26+Android+network+tools;Underworld+%E2%80%94+honest+state+only" alt="TypeScript, Kotlin, Node.js — Windows and Android network tools" />
+  <img src="./assets/signal.svg" alt="Windows / Android · Network tools · Build with honest state · Now: Underworld" width="700" />
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
