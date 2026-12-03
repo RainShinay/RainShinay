@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/signal.svg" alt="Windows / Android · Network tools · Build with honest state · Now: Underworld" width="700" />
+  <img src="./assets/signal-strip.svg" alt="Windows / Android · Network tools · Build with honest state · Now: Underworld" width="700" />
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
