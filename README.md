@@ -85,7 +85,7 @@
 
 ## 04 · PUBLIC SIGNAL
 
-<img src="./assets/stats.svg" alt="RainShinay — public GitHub activity: repositories, stars, contributions, languages and contribution map" width="100%" />
+<img src="./assets/public-signal.svg" alt="RainShinay — public GitHub activity: repositories, stars, contributions, languages and contribution map" width="100%" />
 
 <p align="center">
   <sub>Публичная активность обновляется автоматически. Приватная работа в график не попадает.</sub>

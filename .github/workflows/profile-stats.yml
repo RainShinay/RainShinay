@@ -33,10 +33,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet -- assets/stats.svg; then
+          if git diff --quiet -- assets/public-signal.svg; then
             echo "Stats card is already current"
           else
-            git add assets/stats.svg
+            git add assets/public-signal.svg
             git commit -m "chore: refresh profile stats"
             git push
           fi

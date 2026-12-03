@@ -201,5 +201,5 @@ const svg = [
 ].join("\n");
 
 fs.mkdirSync("assets", { recursive: true });
-fs.writeFileSync("assets/stats.svg", svg, "utf8");
-console.log("stats.svg written: " + weeks.length + " weeks, " + repos.length + " repos, " + calendar.totalContributions + " contributions");
+fs.writeFileSync("assets/public-signal.svg", svg, "utf8");
+console.log("public-signal.svg written: " + weeks.length + " weeks, " + repos.length + " repos, " + calendar.totalContributions + " contributions");
