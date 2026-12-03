@@ -81,8 +81,7 @@
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 <p align="center">
-  <a href="https://t.me/EbbAniYLeim"><img src="https://img.shields.io/badge/Telegram-@EbbAniYLeim-0D100F?style=for-the-badge&logo=telegram&logoColor=B8F36B" alt="Telegram @EbbAniYLeim" /></a>
-  <a href="https://github.com/RainShinay?tab=repositories"><img src="https://img.shields.io/badge/PUBLIC_WORK-EXPLORE-B8F36B?style=for-the-badge&labelColor=0D100F" alt="Explore public work" /></a>
+    <a href="https://github.com/RainShinay?tab=repositories"><img src="https://img.shields.io/badge/PUBLIC_WORK-EXPLORE-B8F36B?style=for-the-badge&labelColor=0D100F" alt="Explore public work" /></a>
 </p>
 
 <p align="center">
