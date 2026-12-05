@@ -67,8 +67,8 @@
 - **Windows** — профили сети, диагностика, восстановление соединения и понятный интерфейс.
 - **Android** — настоящий WARP через WireGuard, проверка выхода через Cloudflare и опциональный Shizuku для Private DNS.
 - **Принцип** — сначала проверить, потом показать статус.
-- **Скачать** — [Underworld 1.3.3 для Windows](https://github.com/RainShinay/Underworld-Releases/releases/latest): установщик, portable-архив и контрольные суммы.
-- **Android 0.1.0 (тест)** — [APK для ручной установки](https://github.com/RainShinay/Underworld-Releases/releases/download/v1.3.3/Underworld-Android-0.1.0.apk): Android 8.0+, без автообновлений и покупок внутри приложения.
+- **Скачать** — [Underworld 1.3.4 для Windows](https://github.com/RainShinay/Underworld-Releases/releases/latest): установщик, portable-архив и контрольные суммы.
+- **Android 0.1.0 (тест)** — [APK для ручной установки](https://github.com/RainShinay/Underworld-Releases/releases/download/v1.3.4/Underworld-Android-0.1.0.apk): Android 8.0+, без автообновлений и покупок внутри приложения.
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
