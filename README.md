@@ -41,8 +41,8 @@
   </tr>
 </table>
 
-> **NOW** — Underworld 0.1: Windows x64 + Android.  
-> WARP, WireGuard, DNS, hosts и диагностика. Исходники продукта закрыты.
+> **NOW** — Underworld 1.3.4: Windows x64 + Android 0.1.1 (тест).  
+> WARP, WireGuard, DNS, hosts и диагностика. Приложение открыто, сервер и сайт — закрыты.
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
