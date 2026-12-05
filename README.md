@@ -41,7 +41,7 @@
   </tr>
 </table>
 
-> **NOW** — Underworld 1.3.4: Windows x64 + Android 0.1.1 (тест).  
+> **NOW** — Underworld 1.3.4: Windows x64 + Android 0.1.2 (тест).  
 > WARP, WireGuard, DNS, hosts и диагностика. Приложение открыто, сервер и сайт — закрыты.
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -68,7 +68,7 @@
 - **Android** — настоящий WARP через WireGuard, проверка выхода через Cloudflare и опциональный Shizuku для Private DNS.
 - **Принцип** — сначала проверить, потом показать статус.
 - **Скачать** — [Underworld 1.3.4 для Windows](https://github.com/RainShinay/Underworld-Releases/releases/latest): установщик, portable-архив и контрольные суммы.
-- **Android 0.1.1 (тест)** — [APK для ручной установки](https://github.com/RainShinay/Underworld-Releases/releases/download/v1.3.4/Underworld-Android-0.1.1.apk): Android 8.0+, без автообновлений и покупок внутри приложения.
+- **Android 0.1.2 (тест)** — [APK для ручной установки](https://github.com/RainShinay/Underworld-Releases/releases/download/v1.3.4/Underworld-Android-0.1.2.apk): Android 8.0+, смена пароля и удаление аккаунта, без автообновлений и покупок внутри приложения.
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
