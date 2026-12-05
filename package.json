@@ -1,0 +1,8 @@
+{
+  "name": "rainshinay-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/"
+  }
+}
